@@ -26,7 +26,7 @@ Before deployment, update these placeholder links in `docs/index.html`:
 ```
 
 **Find and Replace:**
-- `https://chromewebstore.google.com/detail/leetparse/lenebbdagjnijnjobankmhoagffiiial` → Your actual Chrome extension URL
+- `https://chromewebstore.google.com/detail/leetparse/lenebbdagjnijnjobankmhoagffiiial` → Chrome extension URL
 - `https://marketplace.visualstudio.com/items?itemName=Ankitgarg2105.cph-leetparse` → Your actual VS Code extension URL
 - `https://github.com/Ankitgarg2105/LeetParse` → (Keep or update if different)
 
